@@ -11,3 +11,5 @@
 <li><a href="https://github.com/DanDooLoo/HIT140_Assessment-2_Group23/blob/35aa40c796e4c2adf2f04e5802fd5ee20a416ef2/gk_analysis_data_dictionary.xls.xlsx">[Goalkeeper Analysis - Data Dictionary]</a></li>
 <li><a href="https://github.com/DanDooLoo/HIT140_Assessment-2_Group23/blob/3d7d90ddafcf8bcddfc4055b2a30922e50367bf2/Analysis%20Task%204%20-Danielle%20Whitney%20-%20Group%2023%20-%20Statment%20of%20work.pdf">[Analysis Task 4 - Statement of Work]</a></li>
 </ol>
+
+<img width="589" height="459" alt="image" src="https://github.com/user-attachments/assets/f3e8cb6b-e4e4-4338-ac1b-d0948e26067b">
