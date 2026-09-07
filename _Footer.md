@@ -1,1 +1,1 @@
-Footer info
+Wiki created by Danielle Whitney
