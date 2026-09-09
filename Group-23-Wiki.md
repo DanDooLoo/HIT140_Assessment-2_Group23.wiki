@@ -1,6 +1,6 @@
 <h1><strong>Welcome to the HIT140 Assessment 2: Group23 wiki!</strong><h1>
 <br>
-<img src="https://github.com/user-attachments/assets/c030b7cf-55fe-4d0d-9b1a-bea13be044f3">
+<img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/c030b7cf-55fe-4d0d-9b1a-bea13be044f3">
 
 <h3>Reference Documents</h3>
 <a href="https://github.com/user-attachments/files/31111458/Soccer.Positions.Cheat.Sheet.docx">[Soccer Positions Cheat Sheet]</a>
@@ -19,7 +19,7 @@
 <h4>Yellow Card Analysis</h4>
 <p>During the FIFA World Cup 2026, what was the average age of the players and yellow cards that were issued throughout the tournament? Are players with less time on the field more likely to be issued with yellow cards?</p>
 
-<img width="589" height="459" alt="image" src="https://github.com/user-attachments/assets/f3836e27-bb22-4988-bcd1-64ee64de69c2" />    <img width="589" height="459" alt="image" src="https://github.com/user-attachments/assets/c3717625-4828-47ef-bf3b-de3c09b7ed15" />
+<img width="589" height="459" alt="image" src="https://github.com/user-attachments/assets/f3836e27-bb22-4988-bcd1-64ee64de69c2" /><img width="589" height="459" alt="image" src="https://github.com/user-attachments/assets/c3717625-4828-47ef-bf3b-de3c09b7ed15" />
 
 
 
