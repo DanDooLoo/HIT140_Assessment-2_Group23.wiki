@@ -22,5 +22,14 @@
 
 <img width="589" height="459" alt="image" src="https://github.com/user-attachments/assets/f3836e27-bb22-4988-bcd1-64ee64de69c2" /><img width="589" height="459" alt="image" src="https://github.com/user-attachments/assets/c3717625-4828-47ef-bf3b-de3c09b7ed15" />
 
+<h4>Minuets Played - Position Analysis</h4>
+<p> What was the average number of minutes played by field position
+- Exploring the relationship between team ranking and attacking performance
+Analysing Goals Scored and FIFA Rankings
+- Exploring whether higher-ranked teams scored more goals during the FIFA World Cup 2026
+</p>
+<img width="490" height="287" alt="image" src="https://github.com/user-attachments/assets/96f00e61-9748-4562-ad38-8d96f9f3e662" />
+<img width="421" height="246" alt="image" src="https://github.com/user-attachments/assets/20f45214-e54c-4827-b499-a6f38df5ec42" />
+<img width="795" height="171" alt="image" src="https://github.com/user-attachments/assets/547a1d7e-dae6-42b0-ae40-aab31001898e" />
 
 
