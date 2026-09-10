@@ -18,6 +18,7 @@
 <img width="589" height="459" alt="image" src="https://github.com/user-attachments/assets/f3e8cb6b-e4e4-4338-ac1b-d0948e26067b">
 
 <h4>Team Composition and Possession Analysis</h4>
+<p>Do high possession and low possession teams show significant difference in team composition in the FIFA26 World Cup?</p>
 <a href="https://github.com/DanDooLoo/HIT140_Assessment-2_Group23/blob/main/Team%20Possession%20Analysis/Analysis%20Task%203%20-%20Team%20Possession.md">[Analysis Task 3 - Team Possession]</a>
 
 <h4>Yellow Card Analysis</h4>
