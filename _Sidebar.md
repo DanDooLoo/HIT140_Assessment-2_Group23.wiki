@@ -1,8 +1,8 @@
 ## Home
 [Take Me Home](https://github.com/DanDooLoo/HIT140_Assessment-2_Group23/wiki)
 
-### Assessment 2: Group Presentation - Objective 1
+### Assessment 2: Group Presentation
 [Objective 1](https://github.com/DanDooLoo/HIT140_Assessment-2_Group23/wiki/Objective-1-%E2%80%90-Group-Presentation)<br>
 
-### Assessment 3: Group Report - Objective 2
+### Assessment 3: Group Report
 [Objective 2](https://github.com/DanDooLoo/HIT140_Assessment-2_Group23/wiki/Objective-3-%E2%80%90-Linear-Regression-Models-%E2%80%90-Question-2.1-&-2.3)
