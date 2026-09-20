@@ -2,7 +2,7 @@
 **Unit:** S266 HIT140 Foundations of Data Science<br>
 **University:** Charles Darwin University<br>
 <br>
-<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/e4dd0d8b-8e00-423a-bf30-5705ff7b1e2a" />
+<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/65c4947f-90bc-49d7-b24b-9ec005afe8fd" />
 
 ## Reference Documents: Assessment 2: Group Presentation
 <a href="https://github.com/user-attachments/files/31111458/Soccer.Positions.Cheat.Sheet.docx">[Soccer Positions Cheat Sheet]</a>
