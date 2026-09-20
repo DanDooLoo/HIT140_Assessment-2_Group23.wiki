@@ -6,7 +6,7 @@
 - Manuela
 - Judith
 
-<img width="1536" height="700" alt="image" src="https://github.com/user-attachments/assets/fbea0099-5627-4208-9bf0-1222d042f037" />
+<img width="1536" height="600" alt="image" src="https://github.com/user-attachments/assets/fbea0099-5627-4208-9bf0-1222d042f037" />
 <em>[Danielle, Gabby, Manuela and Judith analysing the FIFA World Cup 2026 Stats]</em>
 
 <h3>Reference Documents</h3>
