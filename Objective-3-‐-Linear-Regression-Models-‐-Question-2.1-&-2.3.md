@@ -1,9 +1,8 @@
 <div align="center">
 <h1>Assessment 3: Linear Regression</h1>
 <h2>HIT140 Foundations of Data Science</h2>
-    Charles Darwin University<br>
-    October 2026 
-  </h1>
+<h3>October 2026</h3>
+<img width="180" height="92" alt="image" src="https://github.com/user-attachments/assets/4ef5ddc6-2cc2-40a8-a7cd-f54dd6f63d69" /><br>
 </div>
 
 <h2>Group 23:</h2>
