@@ -2,7 +2,7 @@
 **Unit:** S266 HIT140 Foundations of Data Science<br>
 **University:** Charles Darwin University<br>
 <br>
-<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/65c4947f-90bc-49d7-b24b-9ec005afe8fd" />
+<img width="750" height="900" alt="Untitled" src="https://github.com/user-attachments/assets/76df2650-f132-4fcb-895d-5212e4ec8372" />
 
 ### Assessment 2: Group Presentation
 [Objective 1](https://github.com/DanDooLoo/HIT140_Assessment-2_Group23/wiki/Objective-1-%E2%80%90-Group-Presentation)<br>
