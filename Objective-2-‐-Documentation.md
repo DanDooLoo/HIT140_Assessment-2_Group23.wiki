@@ -12,28 +12,10 @@
 | Judith | S395778 | Online | NSW |
 | Manuela | S320756 | Online | NSW |
 
-<h2>⚽ Project Overview - FIFA World Cup Analysis</h2>
+<h2>⚽ Group 23: Report on FIFA World Cup Linear Regression Model</h2>
 
-**2.1 Linear Regression**<br>
-
-Build and evaluate a linear regression model that predicts the goal difference between two opposing teams in FIFA World Cup 2026 matches. You must compile a dataset that comprises 104 rows, each representing an actual match in the FIFA World Cup 2026. Your dataset must include exactly eight (8) explanatory variables (excluding any ID field). You must thoughtfully decide what these explanatory variables would be and then collect their corresponding data.
-
-<em>Note: All explanatory variables must provide information that is available before a match. 
-For example, the number of shots on target made during a match cannot be used as an explanatory variable for predicting the goal difference of that match.</em>
-
-
-**2.2 Linear Regression**<br>
-
-Build and evaluate a second linear regression model that predicts the number of goals scored by a team in a single FIFA World Cup 2026 match. 
-You must compile a dataset that comprises 208 rows, each representing a team's statistics for a specific match. Your dataset must include exactly eight (8) explanatory variables (excluding any ID field). 
-You must thoughtfully decide what these explanatory variables would be and then collect their corresponding data.<br>
-
-
-<em>Note: All explanatory variables must provide information that is available before a match.  
-For example, the number of shots on target made by a team during a match cannot be used as an explanatory variable for predicting their goal for that match.</em><br>
-
-**Only a maximum of 4 explanatory variables can be shared between Linear Regression 2.1 and Linear Regression 2.2**
-
+<img width="1547" height="11166" alt="image" src="https://github.com/user-attachments/assets/fe462ac7-9751-4331-97d3-ea78814ee181" />
+<br>
 
 <br>
 <h2>Group 23: Assessment 3 - Objective 2 - Linear Regression</h2>
