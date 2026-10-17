@@ -12,4 +12,4 @@
 
 ### How to & Guide Documents:
 [How to convert PDF to PNG using OneNote by D.G.W](https://github.com/DanDooLoo/HIT140_Assessment-2_Group23/blob/c864205376c9eba500cfcec765d6c533851fc046/README.md)<br>
-[FIFA Soccer Positions Explained](https://github.com/user-attachments/files/31111458/Soccer.Positions.Cheat.Sheet.docx)
+[FIFA Soccer Positions Explained by G.D.](https://github.com/user-attachments/files/31111458/Soccer.Positions.Cheat.Sheet.docx)
